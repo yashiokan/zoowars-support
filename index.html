@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ZOOWARS Support</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg: #10171a;
+        --panel: #182224;
+        --text: #f4ebd8;
+        --muted: #d8c9aa;
+        --accent: #c99a3d;
+        --link: #f0c96a;
+      }
+
+      body {
+        margin: 0;
+        background: radial-gradient(circle at top, #243236, var(--bg) 62%);
+        color: var(--text);
+        font-family:
+          -apple-system, BlinkMacSystemFont, "Hiragino Sans",
+          "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+        line-height: 1.7;
+      }
+
+      main {
+        box-sizing: border-box;
+        max-width: 760px;
+        min-height: 100vh;
+        margin: 0 auto;
+        padding: 56px 20px;
+      }
+
+      .panel {
+        border: 1px solid rgba(201, 154, 61, 0.55);
+        border-radius: 12px;
+        background: rgba(24, 34, 36, 0.88);
+        box-shadow: 0 20px 60px rgba(0, 0, 0, 0.28);
+        padding: 28px;
+      }
+
+      h1 {
+        margin: 0 0 8px;
+        font-size: clamp(2rem, 8vw, 4rem);
+        line-height: 1;
+        letter-spacing: 0;
+      }
+
+      p {
+        margin: 0 0 18px;
+        color: var(--muted);
+      }
+
+      nav {
+        display: grid;
+        gap: 12px;
+        margin-top: 28px;
+      }
+
+      a {
+        color: var(--link);
+      }
+
+      nav a {
+        display: block;
+        border: 1px solid rgba(201, 154, 61, 0.42);
+        border-radius: 8px;
+        padding: 14px 16px;
+        background: rgba(16, 23, 26, 0.72);
+        color: var(--text);
+        font-weight: 800;
+        text-decoration: none;
+      }
+
+      nav a span {
+        display: block;
+        color: var(--muted);
+        font-size: 0.9rem;
+        font-weight: 600;
+      }
+
+      footer {
+        margin-top: 22px;
+        color: rgba(216, 201, 170, 0.78);
+        font-size: 0.85rem;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <section class="panel" aria-labelledby="title">
+        <h1 id="title">ZOOWARS</h1>
+        <p>
+          ZOOWARSは、動物の駒を編成して戦う2人用オンライン戦略ボードゲームです。
+          このページでは、サポート情報とプライバシーポリシーを掲載しています。
+        </p>
+        <nav aria-label="サポート関連ページ">
+          <a href="./support.html">
+            サポート
+            <span>お問い合わせ、不具合報告、基本情報</span>
+          </a>
+          <a href="./privacy.html">
+            プライバシーポリシー
+            <span>収集する情報、利用目的、第三者サービス</span>
+          </a>
+        </nav>
+      </section>
+      <footer>Last updated: 2026-07-22</footer>
+    </main>
+  </body>
+</html>
